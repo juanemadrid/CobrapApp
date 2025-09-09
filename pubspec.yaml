@@ -1,0 +1,81 @@
+name: cobrapro
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔥 Firebase - Configuración
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.4
+  firebase_storage: ^11.6.0
+  firebase_database: ^10.4.5
+  firebase_messaging: ^14.7.10   # ✅ Notificaciones push FCM
+
+  # 📷 Imagen desde galería o cámara
+  image_picker: ^1.1.2
+
+  # ✅ Iconos FontAwesome
+  font_awesome_flutter: ^10.7.0
+
+  # 🌐 Abrir links externos como documentos
+  url_launcher: ^6.2.6
+
+  # 📍 Geolocalización
+  geolocator: ^9.0.2
+
+  # 🎙️ Grabación de audio
+  permission_handler: ^12.0.1
+  flutter_sound: ^9.2.13+1
+  path_provider: ^2.1.3
+
+  # 🗓️ Formateo de fechas
+  intl: ^0.20.2
+
+  # 📅 Calendario para detalle de clientes
+  table_calendar: ^3.0.9
+
+  # 📦 Exportar Excel
+  excel: ^2.1.0
+
+  # 🔔 Notificaciones locales (junto a FirebaseMessaging)
+  flutter_local_notifications: ^17.0.1
+
+  # 📂 Abrir archivos directamente (Excel)
+  open_filex: ^4.4.0
+
+  # ✅ Streams combinados
+  rxdart: ^0.27.7
+
+  # ✅ Localización de Flutter (para DatePicker en ES)
+  flutter_localizations:
+    sdk: flutter
+
+  # ✅ Cambiar ícono de la app
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "lib/assets/logo.jpeg"
+
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/

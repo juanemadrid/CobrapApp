@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "154929675943",
+    "project_id": "cobrapro-4587f",
+    "storage_bucket": "cobrapro-4587f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154929675943:android:954fb32afe292fe149e582",
+        "android_client_info": {
+          "package_name": "com.cobrapro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj16nocIdB473FsOt-g1JymOj1isKfWPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154929675943:android:47d1666e2b50b2b149e582",
+        "android_client_info": {
+          "package_name": "com.example.cobrapro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj16nocIdB473FsOt-g1JymOj1isKfWPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
